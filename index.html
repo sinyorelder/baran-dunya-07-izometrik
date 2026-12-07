@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baran · İzometrik şehir</title>
+  <meta name="description" content="Baran'ın yaptığı işler: karakterler, videolar, siteler ve 3D baskılar. Dokuz proje, dokuz bina; kaydırdıkça şehir kuruluyor.">
+  <meta name="theme-color" content="#47b8ff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;800;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="atla" href="#proje-1">Projelere geç</a>
+
+  <header class="hud">
+    <a class="hud-ad" href="#giris">BARAN</a>
+    <div class="hud-nufus" aria-hidden="true">
+      <svg viewBox="0 0 20 20"><path d="M3 9.5 10 3l7 6.5V17H3z" fill="#ff8a3d" stroke="#1d2340" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 17v-4.5h4V17" fill="#fff" stroke="#1d2340" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <span class="hud-etiket">Nüfus</span>
+      <b data-nufus>0</b><span class="hud-toplam">/9</span>
+    </div>
+    <div class="hud-mahalle" aria-hidden="true">
+      <svg viewBox="0 0 20 20"><path d="M10 18s-5.5-5.2-5.5-9.2a5.5 5.5 0 0 1 11 0C15.5 12.8 10 18 10 18z" fill="#ff5470" stroke="#1d2340" stroke-width="1.6"/><circle cx="10" cy="8.6" r="2" fill="#fff"/></svg>
+      <span data-mahalle>Boş ada</span>
+    </div>
+    <a class="hud-iletisim" href="#iletisim">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14v10H3z" fill="#fff" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3.5 6 10 11l6.5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      <span>Postane</span>
+    </a>
+  </header>
+
+  <div class="sahne">
+    <div class="harita" aria-hidden="true">
+      <div class="dunya" data-dunya></div>
+    </div>
+
+    <main class="akis">
+      <!-- GİRİŞ -->
+      <section class="giris" id="giris" data-n="0" data-ad="Boş ada">
+        <div class="afis afis-ada" aria-hidden="true" data-afis="0"></div>
+        <div class="giris-ic">
+          <h1 class="giris-ad"><span>B</span><span>A</span><span>R</span><span>A</span><span>N</span></h1>
+          <p class="giris-tanitim">Karakterler, videolar, siteler ve 3D baskılar yapıyorum. Çoğunu, yapay zekâ ajanlarıyla kurduğum kendi üretim hatlarımda. Bu ada şimdilik boş: aşağı kaydır, her proje bir bina olarak yerine otursun.</p>
+          <ul class="giris-ozet">
+            <li><b>9</b> proje</li>
+            <li><b>7</b> ay</li>
+            <li>Haziran–Aralık 2026</li>
+          </ul>
+          <a class="basla" href="#proje-1">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5v11L13 8z" fill="currentColor"/></svg>
+            Başla
+          </a>
+        </div>
+      </section>
+
+      <!-- 1 -->
+      <section class="bolge" id="proje-1" data-n="1" data-ad="Filament fabrikası" style="--renk:#ff8a3d">
+        <div class="afis" aria-hidden="true" data-afis="1"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">1</span><h2>İlk baskılar</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Haziran–Temmuz 2026</li>
+            <li class="durum">Tamamlandı</li>
+            <li class="mahalle">Filament fabrikası</li>
+          </ul>
+          <p>3D yazıcıyla tanıştığım aylar. Meshy AI'da bir köpek modeli ürettim, bir litofan hazırladım; esnek bir kapibara, Plankton'un tuhaf suratı, bir filament makarası ve Airbus anahtarlıklar dilimleyiciden geçti. Bugünkü atölyenin ilk adımı bu, şehrin de ilk fabrikası.</p>
+          <h3 class="ara-bas">Envanter</h3>
+          <ul class="sandiklar">
+            <li>Meshy AI köpek</li>
+            <li>Litofan</li>
+            <li>Esnek kapibara</li>
+            <li>Plankton</li>
+            <li>Filament makarası</li>
+            <li>Airbus anahtarlık</li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>OrcaSlicer</li><li>Meshy AI</li><li>3D baskı</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 2 -->
+      <section class="bolge" id="proje-2" data-n="2" data-ad="Voksel arena" style="--renk:#6bdc4a">
+        <div class="afis" aria-hidden="true" data-afis="2"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">2</span><h2>Projects.GG</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Temmuz–Kasım 2026</li>
+            <li class="durum">Tamamlandı</li>
+            <li class="mahalle">Voksel arena</li>
+          </ul>
+          <p>Projects.GG adlı Minecraft hayatta kalma sunucusu için yaptığım işler. Önce on saniyelik bir reklam filmi, sonra Instagram ve TikTok videoları, kapaklar ve Discord tanıtımları. Arada iki Minecraft skini hazırladım; Kasım'da sunucunun ban kayıtlarını süzüp özetleyen bir analiz paneli yazdım.</p>
+          <ol class="plan">
+            <li>
+              <h3>Reklam filmi <small>Temmuz</small></h3>
+              <p>Ağaç kesilir, toprak kazılır, sonunda sunucunun sözü gelir: "Gerçek hayatta kalma ustalarının yeri."</p>
+            </li>
+            <li>
+              <h3>Videolar ve kapaklar <small>Ağustos–Ekim</small></h3>
+              <p>Herobrine efsanesi, Hephaistos tapınağı, Zephyr PvP etkinliği, pelerin videosu.</p>
+            </li>
+            <li>
+              <h3>İki böcek, 64×64 <small>Ekim</small></h3>
+              <p>Bir azrail böceği ve bir hamamböceği skini. Bütün gövde, açılmış hâliyle tek bir 64×64 dokuda.</p>
+            </li>
+          </ol>
+          <ul class="kartpostallar" aria-label="Kartpostallar">
+            <li class="kp"><a href="assets/img/projects-reklam.webp" target="_blank" rel="noopener"><img src="assets/img/projects-reklam.webp" alt="Reklam filminden kare: ağaç kesen zırhlı oyuncu, altta Projects.GG yazısı" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/projects-herobrine.webp" target="_blank" rel="noopener"><img src="assets/img/projects-herobrine.webp" alt="Kapak: 'Kanlı Ay', karanlıkta Herobrine" width="600" height="1066" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/projects-piramit.webp" target="_blank" rel="noopener"><img src="assets/img/projects-piramit.webp" alt="Kapak: 'Özel yapılar', piramit önünde iki oyuncu" width="600" height="1066" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/projects-pvp.webp" target="_blank" rel="noopener"><img src="assets/img/projects-pvp.webp" alt="Afiş: 'Zephyr PvP etkinliği'" width="600" height="901" loading="lazy"></a></li>
+            <li class="kp kp-piksel"><img src="assets/img/skin-azrail.png" alt="Azrail böceği skin dokusu, 64×64 piksel" width="64" height="64" loading="lazy"></li>
+            <li class="kp kp-piksel"><img src="assets/img/skin-hamambocegi.png" alt="Hamamböceği skin dokusu, 64×64 piksel" width="64" height="64" loading="lazy"></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>Video kurgu</li><li>Kapak tasarımı</li><li>Piksel çizim</li><li>HTML</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 3 -->
+      <section class="bolge" id="proje-3" data-n="3" data-ad="Sur boyu" style="--renk:#f2b66d">
+        <div class="afis" aria-hidden="true" data-afis="3"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">3</span><h2>Sur Dibinden</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Kasım 2026</li>
+            <li class="durum">16 bölüm</li>
+            <li class="mahalle">Sur boyu</li>
+          </ul>
+          <p>Marul Bey'in İstanbul'un taşlarını anlattığı dikey video serisi. Yedikule'nin marulundan Kız Kulesi'ne, Şahi Topu'ndan Yerebatan'daki iki Medusa'ya on altı bölüm. Anlatan ses benim; görüntüler HTML'den kare kare üretiliyor, her bölüm bir kaynak listesiyle hazırlanıyor.</p>
+          <ul class="kartpostallar" aria-label="Kartpostallar">
+            <li class="kp"><a href="assets/img/sd01.webp" target="_blank" rel="noopener"><img src="assets/img/sd01.webp" alt="Bölüm 1 kapağı: 'Surlar kadar eski: Yedikule marulu'" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/sd03.webp" target="_blank" rel="noopener"><img src="assets/img/sd03.webp" alt="Bölüm 3 kapağı: 'Fatih'in topu'" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/sd05.webp" target="_blank" rel="noopener"><img src="assets/img/sd05.webp" alt="Bölüm 5 kapağı: gemiler karadan" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/sd11.webp" target="_blank" rel="noopener"><img src="assets/img/sd11.webp" alt="Bölüm 11 kapağı: 'İki Medusa', Yerebatan Sarnıcı" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/sd12.webp" target="_blank" rel="noopener"><img src="assets/img/sd12.webp" alt="Bölüm 12 kapağı: 'Açık unutulan kapı?', Kerkoporta" width="540" height="960" loading="lazy"></a></li>
+            <li class="kp"><a href="assets/img/sd14.webp" target="_blank" rel="noopener"><img src="assets/img/sd14.webp" alt="Bölüm 14 kapağı: Kız Kulesi" width="540" height="960" loading="lazy"></a></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>HyperFrames</li><li>ElevenLabs</li><li>Claude Code ajanları</li><li>Senaryo</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 4 -->
+      <section class="bolge" id="proje-4" data-n="4" data-ad="Marul bostanı" style="--renk:#9be15d">
+        <div class="afis" aria-hidden="true" data-afis="4"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">4</span><h2>Marul Bey ve ekibi</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Kasım 2026</li>
+            <li class="durum">Seride oynuyor</li>
+            <li class="mahalle">Marul bostanı</li>
+          </ul>
+          <p>Yedikule bostanından, kare burunlu, pala bıyıklı bir marul: kuru mizahlı, ağırbaşlı, çay tiryakisi. Yanında anlatıcı Sinyor Elder, kaynaklar çeliştiğinde ekranın kenarından çıkan ampul Aydın Efendi, "Aslında…" diye düzelten Enginar Hanım ve hiç konuşmayan kedi Havuç var. Her birinin rolü ve kuralları yazılı.</p>
+          <h3 class="ara-bas">Bostanın sakinleri</h3>
+          <ul class="kartpostallar sakinler">
+            <li class="kp"><img src="assets/img/kr-marul-bey.webp" alt="Marul Bey: kare burunlu, pala bıyıklı marul" width="318" height="450" loading="lazy"><span>Marul Bey</span></li>
+            <li class="kp"><img src="assets/img/kr-sinyor-elder.webp" alt="Sinyor Elder: gözlüklü, beyaz bıyıklı, mavi atkılı karakter" width="368" height="450" loading="lazy"><span>Sinyor Elder</span></li>
+            <li class="kp"><img src="assets/img/kr-aydin-efendi.webp" alt="Aydın Efendi: parmağını kaldırmış yanık bir ampul" width="376" height="450" loading="lazy"><span>Aydın Efendi</span></li>
+            <li class="kp"><img src="assets/img/kr-enginar-hanim.webp" alt="Enginar Hanım: gözlüklü, önlüklü bir enginar" width="230" height="450" loading="lazy"><span>Enginar Hanım</span></li>
+            <li class="kp"><img src="assets/img/kr-havuc.webp" alt="Havuç: turuncu tekir kedi" width="270" height="450" loading="lazy"><span>Havuç</span></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>Karakter tasarımı</li><li>Poz kütüphanesi</li><li>Yazı</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 5 -->
+      <section class="bolge" id="proje-5" data-n="5" data-ad="Film stüdyosu" style="--renk:#ff6b4a">
+        <div class="afis" aria-hidden="true" data-afis="5"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">5</span><h2 lang="en">elder.ai</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Kasım 2026</li>
+            <li class="durum">Çalışıyor</li>
+            <li class="mahalle">Film stüdyosu</li>
+          </ul>
+          <p>Kısa bir istekten dikey video çıkaran stüdyom. Şef ajan isteği ölçülebilir bir kurguya çeviriyor, ses benim sesimden üretiliyor, HyperFrames HTML'i kare kare videoya döküyor. Ölçülebilen her kural bir kapıda; ölçülemeyenleri eleştirmen ajanlar denetliyor.</p>
+          <div class="sinema">
+            <video muted loop playsinline preload="metadata" poster="assets/img/elderai-tanitim-poster.webp" width="960" height="540" aria-label="elder.ai tanıtım videosundan dokuz saniyelik sessiz bir parça">
+              <source src="assets/video/elderai-tanitim.webm" type="video/webm">
+              <source src="assets/video/elderai-tanitim.mp4" type="video/mp4">
+            </video>
+            <button class="video-dugme" type="button" data-durum="durdu" data-video-dugme>
+              <svg class="i-oynat" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg>
+              <svg class="i-durdur" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5h2v9H5zM9 3.5h2v9H9z" fill="currentColor"/></svg>
+              <span data-video-etiket>Oynat</span>
+            </button>
+          </div>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>HyperFrames</li><li>ElevenLabs</li><li>Node</li><li>Python</li><li>ffmpeg</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 6 -->
+      <section class="bolge" id="proje-6" data-n="6" data-ad="Atölye" style="--renk:#48c9b0">
+        <div class="afis" aria-hidden="true" data-afis="6"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">6</span><h2>Elder Labs</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Kasım 2026</li>
+            <li class="durum">Arşivde</li>
+            <li class="mahalle">Atölye</li>
+          </ul>
+          <p>3D atölyenin ilk adı ve ilk sitesi: figür kataloğu, özel üretim formu ve Three.js ile çizilmiş bir baskı sahnesi. Bugünkü 3d.sinyorelder.com bunun üstünde büyüdü.</p>
+          <ul class="kartpostallar" aria-label="Kartpostallar">
+            <li class="kp kp-genis"><a href="assets/img/elderlabs.webp" target="_blank" rel="noopener"><img src="assets/img/elderlabs.webp" alt="Elder Labs Atelier sitesinin masaüstü görünümü" width="1200" height="675" loading="lazy"></a></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>TypeScript</li><li>Cloudflare Pages</li><li>Three.js</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 7 -->
+      <section class="bolge" id="proje-7" data-n="7" data-ad="Vapur iskelesi" style="--renk:#f4d58d">
+        <div class="afis" aria-hidden="true" data-afis="7"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">7</span><h2 class="uzun" lang="en">sinyorelder.com</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Kasım–Aralık 2026</li>
+            <li class="durum">Yayında</li>
+            <li class="mahalle">Vapur iskelesi</li>
+          </ul>
+          <p>Sinyor Elder'in evi: kanallar, seriler, karakterler ve Marul Bey'in replikleri. Kasım'da kurdum; 7 Aralık'ta İstanbul iskelesi temasıyla baştan yeniledim: emaye levhalar, harfleri dönen bir kalkış panosu, vapur bileti biçiminde bir seri kartı.</p>
+          <ul class="kartpostallar" aria-label="Kartpostallar">
+            <li class="kp kp-genis"><a href="assets/img/sinyorelder-com.webp" target="_blank" rel="noopener"><img src="assets/img/sinyorelder-com.webp" alt="sinyorelder.com ana sayfası: lacivert emaye levhalar ve kalkış panosu" width="1366" height="768" loading="lazy"></a></li>
+            <li class="kp kp-genis"><a href="assets/img/sinyorelder-karakterler.webp" target="_blank" rel="noopener"><img src="assets/img/sinyorelder-karakterler.webp" alt="sinyorelder.com Karakterler sayfası" width="1200" height="675" loading="lazy"></a></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>Next.js</li><li>Cloudflare Pages</li><li>Playwright</li>
+          </ul>
+          <a class="git" href="https://sinyorelder.com/">
+            Vapura bin: siteye git
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+      </section>
+
+      <!-- 8 -->
+      <section class="bolge" id="proje-8" data-n="8" data-ad="Beyin kulesi" style="--renk:#ff6fd8">
+        <div class="afis" aria-hidden="true" data-afis="8"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">8</span><h2>Beyin</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Aralık 2026</li>
+            <li class="durum">Her gün açık</li>
+            <li class="mahalle">Beyin kulesi</li>
+          </ul>
+          <p>İkinci beynim. Notlarım, kararlarım ve yapay zekâ ajanlarıyla yaptığım işlerin kaydı tek bir kasada duruyor. Bir ajan işini bitirince oraya bir makbuz bırakıyor; sonraki oturum nereden devam edeceğini oradan okuyor. Aşağıdakiler 7 Aralık 2026 sabahının makbuzları.</p>
+          <h3 class="ara-bas">Kayıt defteri</h3>
+          <ol class="kayitlar">
+            <li><span class="kayit-no">yapilanlar-md-2026-12-07-0410</span><span>YAPILANLAR.md yazıldı; ana sitenin yayın notu gönderildi.</span><b>doğrulandı</b></li>
+            <li><span class="kayit-no">yenileme-yayin-2026-12-07-0355</span><span>Yayın notu bilgi dizinine eklendi.</span><b>doğrulandı</b></li>
+            <li><span class="kayit-no">yenileme-yayin-2026-12-07-0340</span><span>sinyorelder.com ve 3d.sinyorelder.com yayınlandı, canlıda kontrol edildi.</span><b>doğrulandı</b></li>
+          </ol>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>Markdown</li><li>Python</li><li>Ajan hafızası</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 9 -->
+      <section class="bolge" id="proje-9" data-n="9" data-ad="Baskı kulesi" style="--renk:#3ddc97">
+        <div class="afis" aria-hidden="true" data-afis="9"></div>
+        <article class="kart">
+          <div class="kart-bas"><span class="kapi-no" aria-hidden="true">9</span><h2 class="uzun" lang="en">3d.sinyorelder.com</h2></div>
+          <ul class="kunye">
+            <li class="tarih">Aralık 2026</li>
+            <li class="durum">Yayında</li>
+            <li class="mahalle">Baskı kulesi</li>
+          </ul>
+          <p>3D baskı atölyemin sitesi. Açılışta maskot, milimetre ızgaralı bir tablanın üstünde katman katman basılıyor; kenardaki kaydırıcıyla istediğin katmana gidebiliyorsun. Arkasında ürünleri, gelen talepleri ve site metinlerini düzenlediğim küçük bir yönetim paneli var.</p>
+          <ul class="kartpostallar" aria-label="Kartpostallar">
+            <li class="kp kp-genis"><a href="assets/img/3d-sinyorelder.webp" target="_blank" rel="noopener"><img src="assets/img/3d-sinyorelder.webp" alt="3d.sinyorelder.com ana sayfası: baskı tablasında yeşil maskot, 'Hayal et. Basalım.'" width="1366" height="768" loading="lazy"></a></li>
+            <li class="kp kp-genis"><a href="assets/img/3d-katalog.webp" target="_blank" rel="noopener"><img src="assets/img/3d-katalog.webp" alt="3d.sinyorelder.com katalog sayfası" width="1200" height="675" loading="lazy"></a></li>
+          </ul>
+          <ul class="tabelalar" aria-label="Kullandıklarım">
+            <li>HTML</li><li>CSS</li><li>Three.js</li><li>Cloudflare Workers</li><li>D1</li>
+          </ul>
+          <a class="git" href="https://3d.sinyorelder.com/">
+            Kuleye çık: siteye git
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+      </section>
+
+      <!-- İLETİŞİM -->
+      <section class="bolge postane" id="iletisim" data-n="10" data-ad="Belediye ve postane" style="--renk:#4d7cff">
+        <div class="afis" aria-hidden="true" data-afis="10"></div>
+        <article class="kart">
+          <div class="kart-bas">
+            <span class="kapi-no" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M3 5.5h14v10H3z" fill="#fff" stroke="#1d2340" stroke-width="1.7" stroke-linejoin="round"/><path d="M3.5 6 10 11l6.5-5" fill="none" stroke="#1d2340" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+            <h2>Belediye ve postane</h2>
+          </div>
+          <p class="postane-not">Şehir şimdilik dokuz binadan ibaret. Sıradaki proje henüz haritada yok; gelince buraya bir bina daha eklenecek. O zamana kadar beni şu adreslerde bulabilirsin.</p>
+          <div class="kanallar">
+            <div class="kanal-grup">
+              <h3>Hesaplarım</h3>
+              <ul>
+                <li><a href="https://www.instagram.com/sinyorelder/"><b>Instagram</b><span>@sinyorelder</span></a></li>
+                <li><a href="https://www.tiktok.com/@marulbey.ai"><b>TikTok</b><span>@marulbey.ai</span></a></li>
+                <li><a href="https://www.youtube.com/@sinyorelderai"><b>YouTube</b><span>@sinyorelderai</span></a></li>
+                <li><a href="https://www.facebook.com/sinyorelder/"><b>Facebook</b><span>sinyorelder</span></a></li>
+              </ul>
+            </div>
+            <div class="kanal-grup">
+              <h3>Sitelerim</h3>
+              <ul>
+                <li><a href="https://sinyorelder.com/"><b lang="en">sinyorelder.com</b><span>Sinyor Elder ve Marul Bey</span></a></li>
+                <li><a href="https://3d.sinyorelder.com/"><b lang="en">3d.sinyorelder.com</b><span>3D baskı atölyesi</span></a></li>
+              </ul>
+            </div>
+          </div>
+          <a class="basa-don" href="#giris">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.5V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Adaya dön
+          </a>
+        </article>
+        <footer class="kunye-alt">
+          <p>© 2026 Baran. Şehir ve binalar kodla çizildi; kartpostallardaki bütün görseller kendi işlerimden.</p>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
